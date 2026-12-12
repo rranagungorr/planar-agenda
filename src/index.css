@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="sand"] {
+  --tone-50: #faf8f5;
+  --tone-100: #f3eee6;
+  --tone-200: #e5dccd;
+  --tone-300: #d3c3aa;
+  --tone-500: #9e825c;
+  --tone-600: #856946;
+  --tone-700: #6b5236;
+  --tone-900: #3d2e1e;
+}
+
+[data-theme="sage"] {
+  --tone-50: #f5f8f6;
+  --tone-100: #e7efe9;
+  --tone-200: #cfe0d4;
+  --tone-300: #acc8b5;
+  --tone-500: #568265;
+  --tone-600: #436950;
+  --tone-700: #355340;
+  --tone-900: #1e3125;
+}
+
+[data-theme="rose"] {
+  --tone-50: #fbf6f7;
+  --tone-100: #f6eaed;
+  --tone-200: #ebd4da;
+  --tone-300: #dcb4bf;
+  --tone-500: #a85d72;
+  --tone-600: #8e485c;
+  --tone-700: #73394a;
+  --tone-900: #421f29;
+}
+
+[data-theme="lavender"] {
+  --tone-50: #f8f7fb;
+  --tone-100: #efecf7;
+  --tone-200: #dfd9ef;
+  --tone-300: #c5bbe2;
+  --tone-500: #7563a8;
+  --tone-600: #5f4e91;
+  --tone-700: #4c3e75;
+  --tone-900: #2b2244;
+}
+
+[data-theme="ocean"] {
+  --tone-50: #f5f8fa;
+  --tone-100: #e7eff5;
+  --tone-200: #cfe0eb;
+  --tone-300: #a8c6da;
+  --tone-500: #497999;
+  --tone-600: #38617d;
+  --tone-700: #2c4d64;
+  --tone-900: #192d3b;
+}
+
+body {
+  background-color: var(--tone-50);
+  color: var(--tone-900);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
